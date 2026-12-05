@@ -45,7 +45,7 @@ jobs:
           permission-pull-requests: read
           permission-organization-projects: write
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/project_plan
           ref: ${{ inputs.ref || 'main' }}
